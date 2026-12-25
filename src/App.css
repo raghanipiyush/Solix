@@ -1,0 +1,1435 @@
+.solix-navbar {
+  background-color: #f8f9fc;
+  padding: 15px 0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.brand {
+  font-size: 28px;
+  font-weight: 800;
+  color: #173b80 !important;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-links .nav-link {
+  color: #26344a;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links .nav-link:hover {
+  color: #f5ae00;
+}
+
+.login-btn {
+  background: #173b80 !important;
+  border: 2px solid #173b80 !important;
+  border-radius: 30px !important;
+  padding: 9px 22px !important;
+  font-weight: 600 !important;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #f5ae00 !important;
+  border-color: #f5ae00 !important;
+  color: #173b80 !important;
+}
+
+
+/* ================= HERO SECTION ================= */
+.solix-hero {
+  position: relative;
+  width: 100%;
+  min-height: calc(100vh - 78px);
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+/* Natural dark fade — image ke real colors kharab nahi honge */
+.solix-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(10, 16, 24, 0.72) 0%,
+    rgba(10, 16, 24, 0.42) 48%,
+    rgba(10, 16, 24, 0.05) 100%
+  );
+  z-index: 1;
+}
+
+.solix-hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 64px 32px;
+}
+
+.solix-hero-content {
+  max-width: 590px;
+  color: #ffffff;
+}
+
+
+
+.solix-hero-eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 3px;
+  background-color: #22c55e;
+  display: inline-block;
+}
+
+.solix-hero-title {
+  margin: 0 0 18px 0;
+  color: #ffffff;
+  font-size: 54px;
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.8px;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.25);
+}
+
+.solix-hero-desc {
+  margin: 0 0 30px 0;
+  max-width: 500px;
+  color: #f3f4f6;
+  font-size: 17px;
+  line-height: 1.65;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Clean sharp-corner buttons (real brand look) */
+.solix-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.solix-btn-primary,
+.solix-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.solix-btn-primary {
+  background-color: #16a34a;
+  color: #ffffff;
+  border: 2px solid #16a34a;
+}
+
+.solix-btn-primary:hover {
+  background-color: #15803d;
+  border-color: #15803d;
+  color: #ffffff;
+}
+
+.solix-btn-secondary {
+  background-color: rgba(255, 255, 255, 0.94);
+  color: #111827;
+  border: 2px solid rgba(255, 255, 255, 0.94);
+}
+
+.solix-btn-secondary:hover {
+  background-color: #111827;
+  border-color: #111827;
+  color: #ffffff;
+}
+
+/* Simple flat inline stats (no blur box) */
+.solix-hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px;
+  margin-top: 42px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  max-width: 470px;
+}
+
+.solix-stat-item {
+  min-width: 90px;
+}
+
+.solix-stat-value {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.1;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.solix-stat-label {
+  margin: 4px 0 0 0;
+  color: #e5e7eb;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .solix-hero {
+    background-position: center center;
+  }
+
+  .solix-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(10, 16, 24, 0.78) 0%,
+      rgba(10, 16, 24, 0.52) 100%
+    );
+  }
+
+  .solix-hero-title {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 576px) {
+  .solix-hero-container {
+    padding: 52px 20px;
+  }
+
+  .solix-hero-title {
+    font-size: 32px;
+  }
+
+  .solix-hero-desc {
+    font-size: 15px;
+  }
+
+  .solix-btn-primary,
+  .solix-btn-secondary {
+    width: 100%;
+  }
+
+  .solix-hero-stats {
+    gap: 20px;
+    margin-top: 32px;
+  }
+
+  .solix-stat-value {
+    font-size: 22px;
+  }
+}
+
+
+/* ================= ABOUT SECTION ================= */
+html {
+  scroll-behavior: smooth;
+}
+
+.solix-about {
+  background-color: #f8f9fc;
+  padding: 88px 0;
+}
+
+.solix-about-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  align-items: center;
+  gap: 56px;
+}
+
+/* Image Side */
+.solix-about-image-wrap {
+  width: 100%;
+  max-width: 470px;
+  margin: 0 auto;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 22px 45px rgba(23, 59, 128, 0.18);
+  background-color: #0b234e;
+}
+
+.solix-about-image {
+  display: block;
+  width: 100%;
+  height: auto; /* image crop nahi hogi */
+  transition: transform 0.35s ease;
+}
+
+.solix-about-image-wrap:hover .solix-about-image {
+  transform: scale(1.03);
+}
+
+/* Content Side */
+.solix-about-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #16a34a;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.solix-about-eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 3px;
+  background-color: #f5ae00;
+  display: inline-block;
+}
+
+.solix-about-title {
+  margin: 0 0 18px 0;
+  color: #173b80;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.5px;
+}
+
+.solix-about-desc {
+  margin: 0 0 28px 0;
+  color: #4b5563;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* 2x2 Feature Cards */
+.solix-about-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.solix-about-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.solix-about-feature:hover {
+  transform: translateY(-3px);
+  border-color: #cbd5e1;
+  box-shadow: 0 10px 24px rgba(23, 59, 128, 0.08);
+}
+
+.solix-about-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: rgba(23, 59, 128, 0.08);
+  color: #173b80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.solix-about-feature-title {
+  margin: 0 0 4px 0;
+  color: #173b80;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.solix-about-feature-desc {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Buttons */
+.solix-about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.solix-about-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 26px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #173b80;
+  border: 2px solid #173b80;
+  background-color: transparent;
+  transition: all 0.25s ease;
+}
+
+.solix-about-btn-outline:hover {
+  background-color: #173b80;
+  color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .solix-about {
+    padding: 68px 0;
+  }
+
+  .solix-about-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .solix-about-title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 576px) {
+  .solix-about-container {
+    padding: 0 20px;
+  }
+
+  .solix-about-title {
+    font-size: 26px;
+  }
+
+  .solix-about-features {
+    grid-template-columns: 1fr;
+  }
+
+  .solix-about-actions .solix-btn-primary,
+  .solix-about-actions .solix-about-btn-outline {
+    width: 100%;
+  }
+}
+
+
+
+
+
+
+/* ================= SOLAR PLANS SECTION ================= */
+.solix-plans {
+  background-color: #ffffff;
+  padding: 88px 0;
+}
+
+.solix-plans-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.solix-plans-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 52px auto;
+}
+
+.solix-plans-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #16a34a;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.solix-plans-eyebrow::before,
+.solix-plans-eyebrow::after {
+  content: "";
+  width: 24px;
+  height: 3px;
+  background-color: #f5ae00;
+  display: inline-block;
+}
+
+.solix-plans-title {
+  margin: 0 0 14px 0;
+  color: #173b80;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.solix-plans-subtitle {
+  margin: 0;
+  color: #4b5563;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.solix-plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* Plan Card */
+.solix-plan-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f9fc;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 32px 26px 26px 26px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.solix-plan-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(23, 59, 128, 0.1);
+  border-color: #cbd5e1;
+}
+
+.solix-plan-card.popular {
+  background-color: #ffffff;
+  border: 2px solid #16a34a;
+  box-shadow: 0 18px 40px rgba(22, 163, 74, 0.12);
+}
+
+.solix-plan-badge {
+  position: absolute;
+  top: -13px;
+  left: 24px;
+  background-color: #173b80;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 999px;
+  letter-spacing: 0.3px;
+}
+
+.solix-plan-badge.badge-popular {
+  background-color: #f5ae00;
+  color: #111827;
+}
+
+.solix-plan-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.solix-plan-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: rgba(23, 59, 128, 0.08);
+  color: #173b80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.solix-plan-card.popular .solix-plan-icon {
+  background-color: rgba(22, 163, 74, 0.12);
+  color: #16a34a;
+}
+
+.solix-plan-category {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: #6b7280;
+}
+
+.solix-plan-name {
+  margin: 2px 0 0 0;
+  font-size: 22px;
+  font-weight: 800;
+  color: #173b80;
+}
+
+.solix-plan-capacity {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background-color: rgba(23, 59, 128, 0.08);
+  color: #173b80;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.solix-plan-price-wrap {
+  margin-bottom: 12px;
+}
+
+.solix-plan-price {
+  font-size: 34px;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.1;
+}
+
+.solix-plan-subsidy {
+  margin: 6px 0 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.solix-plan-saving {
+  background-color: rgba(22, 163, 74, 0.1);
+  color: #15803d;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.solix-plan-short {
+  margin: 0 0 18px 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4b5563;
+}
+
+.solix-plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 26px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.solix-plan-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.solix-check-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: rgba(22, 163, 74, 0.14);
+  color: #16a34a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.solix-plan-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 13px 20px;
+  border-radius: 10px;
+  background-color: #173b80;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.solix-plan-btn:hover {
+  background-color: #16a34a;
+  color: #ffffff;
+}
+
+.solix-plan-card.popular .solix-plan-btn {
+  background-color: #16a34a;
+}
+
+.solix-plan-card.popular .solix-plan-btn:hover {
+  background-color: #15803d;
+}
+
+/* ================= PLAN DETAILS PAGE ================= */
+.solix-detail-page {
+  background-color: #f8f9fc;
+  min-height: calc(100vh - 78px);
+  padding: 48px 0 88px 0;
+}
+
+.solix-detail-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.solix-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #173b80;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 28px;
+  transition: color 0.2s ease;
+}
+
+.solix-back-link:hover {
+  color: #16a34a;
+}
+
+.solix-detail-hero {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 36px;
+  align-items: start;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  padding: 36px;
+  box-shadow: 0 12px 30px rgba(23, 59, 128, 0.06);
+  margin-bottom: 40px;
+}
+
+.solix-detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.solix-detail-category,
+.solix-detail-size,
+.solix-detail-popular {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.solix-detail-category {
+  background-color: rgba(23, 59, 128, 0.08);
+  color: #173b80;
+}
+
+.solix-detail-size {
+  background-color: rgba(22, 163, 74, 0.12);
+  color: #15803d;
+}
+
+.solix-detail-popular {
+  background-color: #f5ae00;
+  color: #111827;
+}
+
+.solix-detail-title {
+  margin: 0 0 14px 0;
+  font-size: 38px;
+  font-weight: 800;
+  color: #173b80;
+  line-height: 1.15;
+}
+
+.solix-detail-desc {
+  margin: 0 0 28px 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+.solix-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* Pricing Breakdown Box */
+.solix-detail-pricing-card {
+  background-color: #f8f9fc;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.solix-detail-pricing-card h3 {
+  margin: 0 0 18px 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: #173b80;
+}
+
+.solix-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+.solix-price-row.subsidy strong {
+  color: #16a34a;
+}
+
+.solix-price-divider {
+  height: 1px;
+  background-color: #d1d5db;
+  margin: 14px 0;
+}
+
+.solix-price-row.total {
+  font-size: 17px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.solix-price-row.total strong {
+  font-size: 24px;
+  color: #173b80;
+}
+
+.solix-detail-saving-box {
+  background-color: rgba(22, 163, 74, 0.12);
+  color: #15803d;
+  font-size: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Specs & Included Sections */
+.solix-detail-section {
+  margin-bottom: 36px;
+}
+
+.solix-detail-heading {
+  margin: 0 0 22px 0;
+  font-size: 26px;
+  font-weight: 800;
+  color: #173b80;
+}
+
+.solix-specs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.solix-spec-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.solix-spec-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: rgba(23, 59, 128, 0.08);
+  color: #173b80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.solix-spec-label {
+  margin: 0 0 4px 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.solix-spec-value {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.4;
+}
+
+.solix-included-box {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 32px;
+}
+
+.solix-included-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 28px;
+}
+
+.solix-included-grid li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 15px;
+  color: #374151;
+}
+
+.solix-detail-notfound {
+  text-align: center;
+  padding: 80px 24px;
+}
+
+.solix-detail-notfound h2 {
+  color: #173b80;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.solix-detail-notfound p {
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .solix-plans {
+    padding: 68px 0;
+  }
+
+  .solix-plans-title {
+    font-size: 32px;
+  }
+
+  .solix-plans-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin: 0 auto;
+    gap: 32px;
+  }
+
+  .solix-detail-hero {
+    grid-template-columns: 1fr;
+    padding: 28px;
+  }
+
+  .solix-specs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .solix-plans-container,
+  .solix-detail-container {
+    padding: 0 20px;
+  }
+
+  .solix-plans-title,
+  .solix-detail-title {
+    font-size: 26px;
+  }
+
+  .solix-specs-grid,
+  .solix-included-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .solix-detail-actions .solix-btn-primary,
+  .solix-detail-actions .solix-about-btn-outline {
+    width: 100%;
+  }
+}
+
+
+/* ================= SERVICES SECTION ================= */
+.solix-services {
+  background-color: #f8f9fc;
+  padding: 88px 0;
+}
+
+.solix-services-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.solix-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.solix-service-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 28px 24px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.solix-service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(23, 59, 128, 0.08);
+}
+
+.solix-service-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background-color: rgba(23, 59, 128, 0.08);
+  color: #173b80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-bottom: 16px;
+}
+
+.solix-service-title {
+  margin: 0 0 8px 0;
+  font-size: 19px;
+  font-weight: 700;
+  color: #173b80;
+}
+
+.solix-service-desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #6b7280;
+}
+
+/* ================= CONTACT SECTION ================= */
+.solix-contact {
+  background-color: #ffffff;
+  padding: 88px 0;
+}
+
+.solix-contact-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.solix-contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.solix-contact-heading {
+  margin: 0 0 10px 0;
+  font-size: 26px;
+  font-weight: 800;
+  color: #173b80;
+}
+
+.solix-contact-text {
+  margin: 0 0 28px 0;
+  color: #4b5563;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.solix-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.solix-contact-item .solix-service-icon {
+  margin-bottom: 0;
+}
+
+.solix-contact-item h4 {
+  margin: 0 0 2px 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #173b80;
+}
+
+.solix-contact-item p {
+  margin: 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.solix-contact-form {
+  background-color: #f8f9fc;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.solix-contact-form input,
+.solix-contact-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #ffffff;
+  color: #111827;
+  outline: none;
+}
+
+.solix-contact-form input:focus,
+.solix-contact-form textarea:focus {
+  border-color: #173b80;
+}
+
+.solix-contact-form button {
+  align-self: flex-start;
+  cursor: pointer;
+}
+
+.solix-contact-success {
+  margin: 4px 0 0 0;
+  color: #15803d;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ================= FOOTER SECTION ================= */
+.solix-footer {
+  background-color: #173b80;
+  color: #e5e7eb;
+  padding-top: 64px;
+}
+
+.solix-footer-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 32px 48px 32px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+  gap: 36px;
+}
+
+.solix-footer-brand {
+  margin: 0 0 12px 0;
+  font-size: 26px;
+  font-weight: 800;
+  color: #f5ae00;
+}
+
+.solix-footer-desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #d1d5db;
+}
+
+.solix-footer-col h4 {
+  margin: 0 0 16px 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.solix-footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.solix-footer-col a {
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.solix-footer-col a:hover {
+  color: #f5ae00;
+}
+
+.solix-footer-contact {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+.solix-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: center;
+  padding: 18px 20px;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.solix-footer-bottom p {
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .solix-services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .solix-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .solix-footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .solix-services-container,
+  .solix-contact-container,
+  .solix-footer-container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .solix-services-grid,
+  .solix-footer-container {
+    grid-template-columns: 1fr;
+  }
+
+  .solix-contact-form {
+    padding: 22px;
+  }
+
+  .solix-contact-form button {
+    width: 100%;
+  }
+}
+
+/* ================= ADMIN LOGIN PAGE ================= */
+.solix-admin-page {
+  min-height: calc(100vh - 78px);
+  background-color: #f8f9fc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 20px;
+}
+
+.solix-admin-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 36px 28px;
+  box-shadow: 0 14px 32px rgba(23, 59, 128, 0.08);
+  text-align: center;
+}
+
+.solix-admin-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 14px auto;
+  border-radius: 14px;
+  background-color: rgba(23, 59, 128, 0.1);
+  color: #173b80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.solix-admin-title {
+  margin: 0 0 6px 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: #173b80;
+}
+
+.solix-admin-subtitle {
+  margin: 0 0 24px 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.solix-admin-form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 10px;
+}
+
+.solix-admin-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.solix-admin-form input {
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  margin-bottom: 6px;
+}
+
+.solix-admin-form input:focus {
+  border-color: #173b80;
+}
+
+.solix-admin-submit {
+  width: 100%;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.solix-admin-error {
+  margin: 0;
+  color: #dc2626;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.solix-admin-hint {
+  margin: 18px 0 12px 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.solix-admin-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #173b80;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.solix-admin-back:hover {
+  color: #16a34a;
+}
+
+/* ================= ADMIN DASHBOARD PAGE ================= */
+.solix-dashboard {
+  min-height: calc(100vh - 78px);
+  background-color: #f8f9fc;
+  padding: 64px 0;
+}
+
+.solix-dashboard-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.solix-dashboard-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.solix-dashboard-header .solix-about-btn-outline {
+  gap: 8px;
+}
+
+.solix-dashboard-title {
+  margin: 0 0 4px 0;
+  font-size: 32px;
+  font-weight: 800;
+  color: #173b80;
+}
+
+.solix-dashboard-subtitle {
+  margin: 0;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.solix-dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.solix-dashboard-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 28px 24px;
+  text-align: center;
+}
+
+.solix-dashboard-card h3 {
+  margin: 0 0 6px 0;
+  font-size: 34px;
+  font-weight: 800;
+  color: #16a34a;
+}
+
+.solix-dashboard-card p {
+  margin: 0;
+  font-size: 15px;
+  color: #4b5563;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .solix-dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .solix-dashboard-container {
+    padding: 0 20px;
+  }
+}
+
+
+
