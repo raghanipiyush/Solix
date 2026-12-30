@@ -1,45 +1,42 @@
 import { useState } from "react";
 import { Phone, Mail, MapPin, Send } from "lucide-react";
 
-const Contact = () => {
-  const [formData, setFormData] = useState({
-    name: "",
-    phone: "",
-    city: "",
-    message: "",
-  });
+function Contact() {
+  const [name, setName] = useState("");
+  const [phone, setPhone] = useState("");
+  const [city, setCity] = useState("");
+  const [message, setMessage] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
-  const handleChange = (e) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
-  };
-
-  const handleSubmit = (e) => {
+  function handleSubmit(e) {
     e.preventDefault();
     setSubmitted(true);
-    setFormData({ name: "", phone: "", city: "", message: "" });
-  };
+    setName("");
+    setPhone("");
+    setCity("");
+    setMessage("");
+  }
 
   return (
-    <section id="contact" className="solix-contact">
-      <div className="solix-contact-container">
-        <div className="solix-plans-header">
-          <span className="solix-plans-eyebrow">Contact Us</span>
-          <h2 className="solix-plans-title">Request a Free Solar Survey</h2>
-          <p className="solix-plans-subtitle">
+    <section id="contact" className="contact-section">
+      <div className="contact-container">
+        <div className="section-header">
+          <span className="section-label">Contact Us</span>
+          <h2 className="section-title">Request a Free Solar Survey</h2>
+          <p className="section-subtitle">
             Fill out the form below and our team will contact you shortly.
           </p>
         </div>
 
-        <div className="solix-contact-grid">
-          <div className="solix-contact-info">
-            <h3 className="solix-contact-heading">Get in Touch</h3>
-            <p className="solix-contact-text">
+        <div className="contact-grid">
+          <div className="contact-info">
+            <h3 className="contact-heading">Get in Touch</h3>
+            <p className="contact-text">
               Have questions about solar plans, pricing, or subsidy? Reach out to us.
             </p>
 
-            <div className="solix-contact-item">
-              <div className="solix-service-icon">
+            <div className="contact-item">
+              <div className="service-icon">
                 <Phone size={20} />
               </div>
               <div>
@@ -48,8 +45,8 @@ const Contact = () => {
               </div>
             </div>
 
-            <div className="solix-contact-item">
-              <div className="solix-service-icon">
+            <div className="contact-item">
+              <div className="service-icon">
                 <Mail size={20} />
               </div>
               <div>
@@ -58,8 +55,8 @@ const Contact = () => {
               </div>
             </div>
 
-            <div className="solix-contact-item">
-              <div className="solix-service-icon">
+            <div className="contact-item">
+              <div className="service-icon">
                 <MapPin size={20} />
               </div>
               <div>
@@ -69,45 +66,41 @@ const Contact = () => {
             </div>
           </div>
 
-          <form className="solix-contact-form" onSubmit={handleSubmit}>
+          <form className="contact-form" onSubmit={handleSubmit}>
             <input
               type="text"
-              name="name"
               placeholder="Your Name"
-              value={formData.name}
-              onChange={handleChange}
+              value={name}
+              onChange={(e) => setName(e.target.value)}
               required
             />
             <input
               type="tel"
-              name="phone"
               placeholder="Phone Number"
-              value={formData.phone}
-              onChange={handleChange}
+              value={phone}
+              onChange={(e) => setPhone(e.target.value)}
               required
             />
             <input
               type="text"
-              name="city"
               placeholder="Your City"
-              value={formData.city}
-              onChange={handleChange}
+              value={city}
+              onChange={(e) => setCity(e.target.value)}
               required
             />
             <textarea
-              name="message"
               rows="4"
               placeholder="Your Message (optional)"
-              value={formData.message}
-              onChange={handleChange}
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
             />
 
-            <button type="submit" className="solix-btn-primary">
+            <button type="submit" className="green-btn">
               Send Request <Send size={16} />
             </button>
 
             {submitted && (
-              <p className="solix-contact-success">
+              <p className="success-msg">
                 Thank you! Our team will contact you soon.
               </p>
             )}
@@ -116,6 +109,6 @@ const Contact = () => {
       </div>
     </section>
   );
-};
+}
 
 export default Contact;

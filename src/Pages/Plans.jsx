@@ -1,22 +1,22 @@
 import Plancard from "../component/Plancard";
 import { solarPlans } from "../data/Plans";
 
-const Plans = () => {
+function Plans() {
   return (
-    <section id="plans" className="solix-plans"> 
-      <div className="solix-plans-container">
-        <div className="solix-plans-header">
-          <span className="solix-plans-eyebrow">Solar Plans</span>
-          <h2 className="solix-plans-title">
+    <section id="plans" className="plans-section">
+      <div className="plans-container">
+        <div className="section-header">
+          <span className="section-label">Solar Plans</span>
+          <h2 className="section-title">
             Choose the Right Solar Plan for Your Needs
           </h2>
-          <p className="solix-plans-subtitle">
+          <p className="section-subtitle">
             Transparent pricing, Tier-1 panels, and complete subsidy support for
             homes and businesses.
           </p>
         </div>
 
-        <div className="solix-plans-grid">
+        <div className="plans-grid">
           {solarPlans.map((plan) => (
             <Plancard key={plan.id} plan={plan} />
           ))}
@@ -24,6 +24,6 @@ const Plans = () => {
       </div>
     </section>
   );
-};
+}
 
 export default Plans;

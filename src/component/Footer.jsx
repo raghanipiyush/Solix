@@ -1,19 +1,19 @@
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin } from "lucide-react";
 
-const Footer = () => {
+function Footer() {
   return (
-    <footer className="solix-footer">
-      <div className="solix-footer-container">
-        <div className="solix-footer-col">
-          <h3 className="solix-footer-brand">☀ Solix</h3>
-          <p className="solix-footer-desc">
+    <footer className="site-footer">
+      <div className="footer-container">
+        <div className="footer-col">
+          <h3 className="footer-brand">☀ Solix</h3>
+          <p className="footer-desc">
             Switch to clean and affordable solar power for your home or business
             with trusted installation and full subsidy support.
           </p>
         </div>
 
-        <div className="solix-footer-col">
+        <div className="footer-col">
           <h4>Quick Links</h4>
           <ul>
             <li><Link to="/#home">Home</Link></li>
@@ -24,7 +24,7 @@ const Footer = () => {
           </ul>
         </div>
 
-        <div className="solix-footer-col">
+        <div className="footer-col">
           <h4>Services</h4>
           <ul>
             <li><Link to="/#services">Free Site Survey</Link></li>
@@ -34,19 +34,19 @@ const Footer = () => {
           </ul>
         </div>
 
-        <div className="solix-footer-col">
+        <div className="footer-col">
           <h4>Contact</h4>
-          <p className="solix-footer-contact"><Phone size={15} /> +91 9724983943</p>
-          <p className="solix-footer-contact"><Mail size={15} /> info@solixsolar.in</p>
-          <p className="solix-footer-contact"><MapPin size={15} /> Surat, Gujarat</p>
+          <p className="footer-contact"><Phone size={15} /> +91 9724983943</p>
+          <p className="footer-contact"><Mail size={15} /> info@solixsolar.in</p>
+          <p className="footer-contact"><MapPin size={15} /> Surat, Gujarat</p>
         </div>
       </div>
 
-      <div className="solix-footer-bottom">
+      <div className="footer-bottom">
         <p>© {new Date().getFullYear()} Solix Solar. All rights reserved.</p>
       </div>
     </footer>
   );
-};
+}
 
 export default Footer;

@@ -1,33 +1,33 @@
 import { Link } from "react-router-dom";
 import { LogOut } from "lucide-react";
 
-const Admindashboard = () => {
+function Admindashboard() {
   return (
-    <section className="solix-dashboard">
-      <div className="solix-dashboard-container">
-        <div className="solix-dashboard-header">
+    <section className="dashboard-page">
+      <div className="dashboard-container">
+        <div className="dashboard-header">
           <div>
-            <h2 className="solix-dashboard-title">Welcome, Admin</h2>
-            <p className="solix-dashboard-subtitle">
+            <h2 className="dashboard-title">Welcome, Admin</h2>
+            <p className="dashboard-subtitle">
               Solix Solar Frontend Dashboard (Demo)
             </p>
           </div>
 
-          <Link to="/admin-login" className="solix-about-btn-outline">
+          <Link to="/admin-login" className="outline-btn">
             <LogOut size={16} /> Logout
           </Link>
         </div>
 
-        <div className="solix-dashboard-stats">
-          <div className="solix-dashboard-card">
+        <div className="dashboard-stats">
+          <div className="dashboard-card">
             <h3>12</h3>
             <p>New Inquiries</p>
           </div>
-          <div className="solix-dashboard-card">
+          <div className="dashboard-card">
             <h3>3</h3>
             <p>Active Solar Plans</p>
           </div>
-          <div className="solix-dashboard-card">
+          <div className="dashboard-card">
             <h3>1000+</h3>
             <p>Total Installations</p>
           </div>
@@ -35,6 +35,6 @@ const Admindashboard = () => {
       </div>
     </section>
   );
-};
+}
 
 export default Admindashboard;

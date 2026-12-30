@@ -12,7 +12,7 @@ import Plandetails from "./Pages/Plandetails";
 import Adminlogin from "./Pages/Adminlogin";
 import Admindashboard from "./Pages/Admindashboard";
 
-const HomePage = () => {
+function HomePage() {
   return (
     <>
       <Home />
@@ -22,16 +22,16 @@ const HomePage = () => {
       <Contact />
     </>
   );
-};
+}
 
-const ScrollHandler = () => {
+function ScrollToTop() {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
     if (hash) {
-      const target = document.querySelector(hash);
-      if (target) {
-        target.scrollIntoView({ behavior: "smooth" });
+      const section = document.querySelector(hash);
+      if (section) {
+        section.scrollIntoView({ behavior: "smooth" });
       }
     } else {
       window.scrollTo(0, 0);
@@ -39,13 +39,13 @@ const ScrollHandler = () => {
   }, [pathname, hash]);
 
   return null;
-};
+}
 
 function App() {
   return (
     <>
       <Navbar />
-      <ScrollHandler />
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/plans/:id" element={<Plandetails />} />
